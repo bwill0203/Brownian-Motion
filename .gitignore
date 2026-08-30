@@ -1,0 +1,24 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Video data (large, not versioned)
+*.avi
+*.mp4
+*.mov
+*.mkv
+
+# Generated figures and output
+*.png
+*.pdf
+*.csv
+
+# Editor / OS / local tooling
+.vscode/
+.claude/
+.DS_Store
